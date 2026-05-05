@@ -87,7 +87,7 @@ function App() {
   return (
     <div className="page-shell">
       <header className="hero">
-        <p className="eyebrow">College Portal</p>
+        <p className="eyebrow">College Portal!!</p>
         <h1>Student Registration Desk</h1>
         <p className="hero-copy">
           Register learners, track entries, and quickly search the roster from one place.
